@@ -1,0 +1,78 @@
+.Div1 {
+   border:15px solid #9981dd;
+   width:400px; height:500px; margin:250px;
+   padding:30px;
+   border-radius:5%;
+   text-align:center;
+   color: purple;
+  background:linear-gradient(to top,#9790f7, white);             
+              background-attachment:Fixed;
+}
+.Div2 {
+    text-align:center;
+}
+
+.Box2 {
+    text-align:center;
+    border:15px solid #9981dd;
+   width:400px; height:300px; margin:100px;
+   margin-left:240px;
+   padding:30px;
+   border-radius:5%;
+   text-align:center;
+   color: purple;
+  background:linear-gradient(to top,#9790f7, white);          
+    
+}
+.Ma{
+    Transform: translateY(-200px);
+}
+
+.Div3 {
+    text-align:center; 
+    
+    }
+    
+    .Div4 {
+    text-align:center; 
+    }
+    
+     .Div5 {
+    text-align:center; 
+    margin-top:50px;
+    }
+    .Div6 {
+    text-align:center; 
+    }
+.Gift {
+   text-align:center;
+}
+.P1 {
+    border:10px solid #9981dd;width:260px;height:15px;
+     margin:28px;border-radius:5%;
+    margin-left:330px;
+  background:linear-gradient(to top,#9790f7, white);
+  text-align:center;
+               
+}
+.ol1 {
+    font-size:20px;
+}
+.mar{
+    margin-top:400px;
+}
+.mar2{
+    margin-top:220px;}
+.Div10 {
+    text-align:center;
+    border:15px solid #9981dd;
+   width:400px; height:300px;
+   margin-top:500px;
+    margin:100px;
+   margin-left:240px;
+   padding:30px;
+   border-radius:5%;
+   text-align:center;
+   color: purple;
+  background:linear-gradient(to top,#9790f7, white);     
+}
